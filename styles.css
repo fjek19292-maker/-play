@@ -435,3 +435,9 @@ canvas.gb-av { width: 80px; height: 116px; flex: none; cursor: pointer; } .gb-ro
 .gb-send { display: flex; gap: 8px; padding: 10px; background: #f4f4f4; } .gb-input1 { flex: 1; border: 1px solid #ccc; padding: 12px; font-size: 16px; }
 .gb-sendbtn { border: 1px solid #ccc; background: #fff; padding: 0 16px; font-size: 15px; color: #2e3a4e; }
 .hill-hit { position: absolute; left: 0; bottom: 0; width: 40%; height: 100%; cursor: pointer; }
+.react.heart { flex: none; flex-direction: row; align-items: center; font-size: 15px; padding: 0 10px; }
+.react.heart .hrt { font-size: 26px; color: #aaa; line-height: 1; } .react.heart.on .hrt { color: #ff4f7a; }
+.react-bar:has(.react.heart) { justify-content: flex-start; background: #f7f7f7; }
+/* 신규 표시: 작은 빨간 칸 (앱과 같게) */
+.badge-new { background: #ff4f4f; color: #fff; border-radius: 6px; padding: 0 4px; font-size: 10px; line-height: 15px; z-index: 2; }
+.scell { position: relative; } .scell .dup-count { bottom: 58px; }
